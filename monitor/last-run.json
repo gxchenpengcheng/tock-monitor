@@ -1,6 +1,6 @@
 {
  "ok": true,
- "time": "2026-12-15 16:49:15 北京时间",
+ "time": "2026-12-16 09:57:43 北京时间",
  "symbol": "sh588170",
  "name": "科创半导体ETF华夏",
  "strategy": "策略组合(3) · 全部同意",
@@ -13,19 +13,19 @@
  "positions": {
   "day": {
    "position": "empty",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-16",
    "close": 0.82
   },
   "m30": {
    "position": "hold",
-   "lastDate": "2026-12-15 14:30",
-   "close": 0.816
+   "lastDate": "2026-12-15 15:00",
+   "close": 0.818
   }
  },
  "details": {
   "day": {
    "position": "empty",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-16",
    "close": 0.82,
    "votes": [
     {
@@ -44,8 +44,8 @@
   },
   "m30": {
    "position": "hold",
-   "lastDate": "2026-12-15 14:30",
-   "close": 0.816,
+   "lastDate": "2026-12-15 15:00",
+   "close": 0.818,
    "votes": [
     {
      "label": "价格穿越均线(5,1)",
